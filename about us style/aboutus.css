@@ -1,0 +1,377 @@
+*{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-padding-top: 4rem;
+  scroll-behavior: smooth;
+  list-style: none;
+  text-decoration: none;
+
+}
+:root{
+  --main-color: #c92f49;
+  --secondary-color: #edeae3;
+  --text-color: #1b1b1b;
+  --bg-color: #fff;
+/* --box-shadow: inset 6px 6px 8px #dadada, inset -6px -6px 8px #ffffff; */
+  --box-shadow: 2px 2px 10px 14px rgb(14 55 54 / 15%); 
+
+}
+
+
+header {
+  position: fixed;
+  width: 100%;
+  height: 10%;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 100px;
+  background: rgba(0,0,0,0.2);
+  transition: 0.5s linear;
+}
+.logo img{
+  width: 70px;
+  position: absolute;
+  top: 2px;
+  margin-bottom: 5px;
+  margin-left: -40px; 
+  border-radius: 50%;   
+}
+
+.navbar{
+  display: flex;
+}
+.navbar a{
+  text-decoration: none;
+  display: inline-block;
+  padding: 8PX 20PX;
+  color: var(--bg-color);
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid transparent; /* Transparent border initially */
+  transition: all 0.3s ease; /* Smooth transition */
+}
+.navbar a:hover{
+  font-weight: 600;
+  /* background-color: var(--bg-color); */
+  border-color: var(--bg-color);
+  background-color: black;
+  border-radius: 0.2rem;
+  color: var(--main-color);
+  /* transition: 0.5s all linear; */
+  transform: scale(1.2); /* Enlarge the link */
+}
+#menu-icon{
+  color: var(--bg-color);
+  font-size: 24px;
+  z-index: 100001;
+  cursor: pointer;
+  display: none;
+}
+.header-icon{
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 10000;
+  display: flex;
+  column-gap: 0.8rem;
+}
+.header-icon .bx{
+  color:var(--bg-color);
+}
+.search-box{
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--bg-color);
+  width: 100%;
+  
+}
+.search-box.active{
+  display: block;
+  box-shadow: var(--box-shadow);
+  transition: 0.25s all linear;
+  
+}
+
+.search-box input{
+  padding: 20px;
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+  color: var(--main-color);
+}
+
+.header .search-box input::placeholder{
+  font-size: 1rem;
+  font-weight: 500;
+
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #1b1815;
+  color: #fff;
+}
+.about-banner {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-banner img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.about-banner h1 {
+    position: absolute;
+    left: 5%;
+    bottom: 50px;
+    color: rgb(253, 252, 252);
+    font-size: 60px;
+    font-weight: bolder;
+}
+
+.content-wrapper {
+  display: flex;
+  padding: 20px;
+}
+
+.info-box {
+  flex: 1;
+  padding: 20px;
+  background-color: rgba(245, 241, 241, 0.152);;
+}
+
+.info-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.image-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 10px;
+  width: 100%;
+}
+
+.image-section img {
+  width: 100%; 
+  height: auto;
+  object-fit: cover;
+}
+.image-section img:hover {
+  transform: translateY(-10px); 
+}
+.contents{
+  display: flex;
+  height: 500px;
+  width: auto;
+  font-size: 18px;
+}
+.firstpart{
+  background-color: rgba(247, 243, 243, 0.155);
+  color: white;
+  margin: 30px;
+  padding: 30px;
+}
+.firstpart h1{
+  text-align: center;
+  font-weight: bold;
+}
+.secondpart{
+  background-color: rgba(245, 241, 241, 0.152);
+  color: white;
+  margin: 30px;
+  padding: 30px;
+}
+.secondpart h1{
+  text-align: center;
+  text-decoration: underline;
+}
+
+.games-section {
+  padding: 20px 0;
+}
+
+.games-section h2 {
+  color: #fffffc;
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+
+}
+
+.games-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.games-list img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+}
+.why-choose-us {
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  text-align: center;
+  background-color: rgba(245, 241, 241, 0.152);
+}
+
+.why-choose-us h2 {
+  color: #f6f6f5;
+}
+.footer {
+  background:aqua(0,0,0,0.2);
+  padding: 40px 0;
+  position: relative; /* Ensures it stays at the bottom */
+  z-index: 10; /* Higher stacking priority */
+  width: 100%; /* Occupies full width */
+  color: white;
+  overflow: hidden; /* Prevents video overflow */
+  z-index: 2;
+}
+
+.video-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Places video behind content */
+  overflow: hidden;
+}
+
+
+.video-wrapper video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: auto;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover; /* Ensures the video covers the footer */
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  position: relative; /* Keeps content above video */
+  z-index: 2; /* Ensures it appears on top */
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fbfbfb;
+}
+
+.footer-section ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.name{
+  margin: 0 -10px
+}
+.footer-section ul li a:hover {
+  color: #f60737;
+
+}
+
+.logo {
+  
+  width: 170px;
+  height: 170px;
+  margin-bottom: 5px;
+  margin-left: -40px; 
+  border-radius: 50%;
+ 
+  
+}
+p{
+  text-align: left;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-icons a img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+table  th td {
+  border: 2px solid black;
+  border-collapse: collapse;
+  padding:0;
+} 
+
+/* Copyright background */
+.footerBottom{
+  /* background-color: #000000;\ */
+  padding: 20px;
+  text-align: center;
+}
+.footerBottom p{
+  color: white;
+}
+.designer{
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0px 5px;
+}

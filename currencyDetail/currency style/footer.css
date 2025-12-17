@@ -1,0 +1,132 @@
+.footer {
+    background:aqua(0,0,0,0.2);
+    padding: 40px 0;
+    position: relative; /* Ensures it stays at the bottom */
+    z-index: 10; /* Higher stacking priority */
+    width: 100%; /* Occupies full width */
+    color: white;
+    overflow: hidden; /* Prevents video overflow */
+    z-index: 2;
+}
+
+.video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Places video behind content */
+    overflow: hidden;
+}
+
+
+.video-wrapper video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: auto;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover; /* Ensures the video covers the footer */
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    position: relative; /* Keeps content above video */
+    z-index: 2; /* Ensures it appears on top */
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fbfbfb;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.name{
+    margin: 0 -10px
+}
+.footer-section ul li a:hover {
+    color: #f60737;
+
+}
+
+.logo {
+    
+    width: 170px;
+    height: 170px;
+    margin-bottom: 5px;
+    margin-left: -40px; 
+    border-radius: 50%;
+   
+    
+}
+p{
+    text-align: left;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icons a img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+}
+
+table  th td {
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding:0;
+} 
+
+/* Copyright background */
+.footerBottom{
+    /* background-color: #000000;\ */
+    padding: 20px;
+    text-align: center;
+}
+.footerBottom p{
+    color: white;
+}
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
+
